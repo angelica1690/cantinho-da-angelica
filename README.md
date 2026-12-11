@@ -2,7 +2,7 @@
 
 Traduções brasileiras de jogos de PlayStation feitas por Angélica.
 
-O site reúne informações, andamento, instruções e downloads dos projetos de tradução. **Legend of Legaia** tem um patch disponível; **The Legend of Dragoon** está em revisão com base na versão japonesa e, por enquanto, sem patch para download.
+O site reúne informações, andamento, instruções e downloads dos projetos de tradução. **Legend of Legaia** tem um patch disponível; **The Legend of Dragoon** oferece patches separados para os quatro CDs, com revisão baseada na versão japonesa.
 
 ## Site
 
@@ -15,7 +15,7 @@ O site está publicado em:
 - `index.html`: página inicial e catálogo de traduções;
 - `sobre/`: apresentação do Cantinho da Angélica;
 - `projetos/legend-of-legaia/`: página do primeiro projeto;
-- `projetos/the-legend-of-dragoon/`: andamento da revisão por CD, aviso sobre os patches dos CDs 1 e 2, capas dos CDs e capturas da revisão japonesa;
+- `projetos/the-legend-of-dragoon/`: andamento da revisão por CD, downloads separados dos quatro CDs, capas dos CDs e capturas da revisão japonesa;
 - `duvidas-frequentes/`: dúvidas gerais sobre patches e arquivos de jogos;
 - `projetos/legend-of-legaia/relatar-erro/`: página separada para o envio privado de relatos;
 - `projetos/the-legend-of-dragoon/relatar-erro/`: página de relatos para The Legend of Dragoon;
