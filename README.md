@@ -15,7 +15,7 @@ O site está publicado em:
 - `index.html`: página inicial e catálogo de traduções;
 - `sobre/`: apresentação do Cantinho da Angélica;
 - `projetos/legend-of-legaia/`: página do primeiro projeto;
-- `projetos/the-legend-of-dragoon/`: andamento da revisão por CD, downloads separados dos quatro CDs, capas dos CDs e capturas da revisão japonesa;
+- `projetos/the-legend-of-dragoon/`: tradução concluída, downloads separados por CD, capas dos discos e capturas da revisão japonesa;
 - `duvidas-frequentes/`: dúvidas gerais sobre patches e arquivos de jogos;
 - `projetos/legend-of-legaia/relatar-erro/`: página separada para o envio privado de relatos;
 - `projetos/the-legend-of-dragoon/relatar-erro/`: página de relatos para The Legend of Dragoon;
